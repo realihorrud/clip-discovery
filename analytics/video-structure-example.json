@@ -1,0 +1,25 @@
+{
+  "clip_id": "",
+  "speaker": "",
+  "topic": "",
+  "subtopic": "",
+  "language": "ru",
+  "duration": 42,
+  "hook": "",
+  "summary": "",
+  "main_quote": "",
+  "emotion": "anger",
+  "controversy_score": 8,
+  "educational_score": 6,
+  "story_score": 9,
+  "retention_prediction": 84,
+  "target_audience": [
+    "entrepreneurs",
+    "startup founders"
+  ],
+  "keywords": [
+    "деньги",
+    "бизнес",
+    "банк"
+  ]
+}
